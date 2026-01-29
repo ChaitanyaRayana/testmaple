@@ -1213,7 +1213,12 @@ export const industriesSolutions = {
             'Regulatory retention schedule enforcement',
             'Bank-grade encryption and access controls',
           ],
-          buttonsText: ['Learn More About MR Records'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Records',
+              href: '/platform/mr-records',
+            },
+          ],
           image: StateGovernImage,
         },
         {
@@ -1227,7 +1232,12 @@ export const industriesSolutions = {
             'Customer account inquiry resolution',
             'Complete audit trail of all requests',
           ],
-          buttonsText: ['Learn More About MR Requests'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Requests',
+              href: '/platform/mr-request',
+            },
+          ],
           image: MRRequestImage,
         },
         {
@@ -1241,7 +1251,12 @@ export const industriesSolutions = {
             'Real-time process monitoring dashboards',
             'Integration with core banking systems',
           ],
-          buttonsText: ['Learn More About MR Workflows'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Workflows',
+              href: '/platform/mr-workflow',
+            },
+          ],
           image: MRWorkFlowImage,
         },
       ],
@@ -1398,7 +1413,12 @@ export const industriesSolutions = {
             'Automated retention based on policy type and state regulations',
             'Integration with core insurance platforms',
           ],
-          buttonsText: ['Learn More About MR Records'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Records',
+              href: '/platform/mr-records',
+            },
+          ],
           image: StateGovernImage,
           icon: 'UnlimitedIcon',
         },
@@ -1412,7 +1432,12 @@ export const industriesSolutions = {
             'Regulatory audit and examination support',
             'Complete request tracking and audit trails',
           ],
-          buttonsText: ['Learn More About MR Requests'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Requests',
+              href: '/platform/mr-request',
+            },
+          ],
           image: MRRequestImage,
           icon: 'FileIcon',
         },
@@ -1426,7 +1451,12 @@ export const industriesSolutions = {
             'Policy renewal and endorsement processing',
             'Real-time workflow analytics and reporting',
           ],
-          buttonsText: ['Learn More About MR Workflows'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Workflows',
+              href: '/platform/mr-workflow',
+            },
+          ],
           image: MRWorkFlowImage,
           icon: 'LightingIcon',
         },
@@ -1583,7 +1613,12 @@ export const industriesSolutions = {
             'Automated retention based on record type and regulations',
             'Integration with healthcare systems and EMRs',
           ],
-          buttonsText: ['Learn More About MR Records'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Records',
+              href: '/platform/mr-records',
+            },
+          ],
           image: StateGovernImage,
           icon: 'UnlimitedIcon',
         },
@@ -1597,7 +1632,12 @@ export const industriesSolutions = {
             'Regulatory audit and compliance support',
             'Complete request tracking and audit trails',
           ],
-          buttonsText: ['Learn More About MR Requests'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Requests',
+              href: '/platform/mr-request',
+            },
+          ],
           image: MRRequestImage,
           icon: 'FileIcon',
         },
@@ -1611,7 +1651,12 @@ export const industriesSolutions = {
             'Compliance and audit preparation automation',
             'Real-time workflow analytics and reporting',
           ],
-          buttonsText: ['Learn More About MR Workflows'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Workflows',
+              href: '/platform/mr-workflow',
+            },
+          ],
           image: MRWorkFlowImage,
           icon: 'LightingIcon',
         },
@@ -1765,7 +1810,12 @@ export const industriesSolutions = {
             'Automated retention based on record type and regulations',
             'Integration with student information systems',
           ],
-          buttonsText: ['Learn More About MR Records'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Records',
+              href: '/platform/mr-records',
+            },
+          ],
           image: StateGovernImage,
           icon: 'UnlimitedIcon',
         },
@@ -1779,7 +1829,12 @@ export const industriesSolutions = {
             'Regulatory audit and compliance support',
             'Complete request tracking and audit trails',
           ],
-          buttonsText: ['Learn More About MR Requests'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Requests',
+              href: '/platform/mr-request',
+            },
+          ],
           image: MRRequestImage,
           icon: 'FileIcon',
         },
@@ -1793,7 +1848,12 @@ export const industriesSolutions = {
             'Student records transfer and verification',
             'Real-time workflow analytics and reporting',
           ],
-          buttonsText: ['Learn More About MR Workflows'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Workflows',
+              href: '/platform/mr-workflow',
+            },
+          ],
           image: MRWorkFlowImage,
           icon: 'LightingIcon',
         },
@@ -1949,7 +2009,12 @@ export const industriesSolutions = {
             'Automated retention based on document type and regulations',
             'Integration with ERP and manufacturing systems',
           ],
-          buttonsText: ['Learn More About MR Records'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Records',
+              href: '/platform/mr-records',
+            },
+          ],
           image: StateGovernImage,
           icon: 'UnlimitedIcon',
         },
@@ -1963,7 +2028,12 @@ export const industriesSolutions = {
             'Regulatory audit and compliance support',
             'Complete request tracking and audit trails',
           ],
-          buttonsText: ['Learn More About MR Requests'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Requests',
+              href: '/platform/mr-request',
+            },
+          ],
           image: MRRequestImage,
           icon: 'FileIcon',
         },
@@ -1977,7 +2047,12 @@ export const industriesSolutions = {
             'Non-conformance and CAPA process automation',
             'Real-time workflow analytics and reporting',
           ],
-          buttonsText: ['Learn More About MR Workflows'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Workflows',
+              href: '/platform/mr-workflow',
+            },
+          ],
           image: MRWorkFlowImage,
           icon: 'LightingIcon',
         },
@@ -2131,7 +2206,12 @@ export const industriesSolutions = {
             'Automated retention based on state retention schedules',
             'Integration with legacy government systems',
           ],
-          buttonsText: ['Learn More About MR Records'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Records',
+              href: '/platform/mr-records',
+            },
+          ],
           image: StateGovernImage,
           icon: 'UnlimitedIcon',
         },
@@ -2145,7 +2225,12 @@ export const industriesSolutions = {
             'Regulatory audit and compliance support',
             'Complete request tracking and audit trails',
           ],
-          buttonsText: ['Learn More About MR Requests'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Requests',
+              href: '/platform/mr-request',
+            },
+          ],
           image: MRRequestImage,
           icon: 'FileIcon',
         },
@@ -2160,7 +2245,12 @@ export const industriesSolutions = {
             'Inter-departmental routing and collaboration',
             'Real-time workflow analytics and reporting',
           ],
-          buttonsText: ['Learn More About MR Workflows'],
+          buttonsText: [
+            {
+              label: 'Learn More About MR Workflows',
+              href: '/platform/mr-workflow',
+            },
+          ],
           image: MRWorkFlowImage,
           icon: 'LightingIcon',
         },

@@ -98,7 +98,7 @@ export default function Home() {
                 </p>
                 <div className="flex flex-row gap-4">
                   <Button gradientColor="bg-linear-to-br from-[#929aa1] to-[#88afd3] text-white rounded hover:text-white px-8">
-                    Watch demo
+                    Request a Demo
                   </Button>
                 </div>
               </div>
