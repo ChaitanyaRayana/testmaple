@@ -11,7 +11,7 @@ import ChipText from '../common/ChipText';
 import ZigZagHomeSection from '../common/ZigZagHomeSection';
 import Image from 'next/image';
 // import heroSectionBgTwoImage from '@/public/assets/images/png/bg-abstract.png';
-import heroSectionBgTwoImage from '@/public/assets/images/png/bg-abstract3.png';
+import heroSectionBgTwoImage from '@/public/assets/images/png/bg-abstract4.png';
 
 export default function SolutionPageClient({ contentToDisplay, pathName }) {
   useEffect(() => {
@@ -50,7 +50,7 @@ export default function SolutionPageClient({ contentToDisplay, pathName }) {
 
       <main className="flex w-full relative z-1 max-w-7xl mx-auto  flex-col items-center bg-white">
         {/* // Section one */}
-        <VerticalBorderPattern gradientName="backgroundGlow">
+        <VerticalBorderPattern gradientName="heroBackground">
           <Image
             src={heroSectionBgTwoImage}
             alt=""

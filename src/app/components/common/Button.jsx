@@ -13,7 +13,10 @@ function Button({
 }) {
   const childrenName =
     children === 'Schedule Demo' ||
+    children === 'Schedule a Demo' ||
+    children === 'Request a Demo' ||
     children === 'Get Started Today' ||
+    children === 'Get started today' ||
     children === 'Contact Us' ||
     children === 'Contact Our Team' ||
     children === 'Contact Sales' ||
