@@ -26,11 +26,16 @@ import StateGovernImage from '@/public/assets/images/png/datagovernance.png';
 import RetentionPoliciesImage from '@/public/assets/images/png/Zerofriction.png';
 import SeamlessIntegration from '@/public/assets/images/png/SeamlessIntegration.png';
 import EnterprisegradesecurityImage from '@/public/assets/images/png/Enterprisegradesecurity.png';
+import FinanceImageOne from '@/public/assets/images/png/department/Finance.png'; // latest image previous image is Finance.png in the same folder
 import FinanceImage from '@/public/assets/images/png/department/Finance2.png'; // latest image previous image is Finance.png in the same folder
 import CustomerServiceImage from '@/public/assets/images/png/department/CustomerSupport.png';
+import LegalImageOne from '@/public/assets/images/png/department/Legal.png'; // latest image previous image is Legal.png in the same folder
 import LegalImage from '@/public/assets/images/png/department/Legal2.png'; // latest image previous image is Legal.png in the same folder
+import OperationsImageOne from '@/public/assets/images/png/department/operations.png';
 import OperationsImage from '@/public/assets/images/png/department/Operations2.png';
 import RDImage from '@/public/assets/images/png/department/RnD.png';
+import RDImageOne from '@/public/assets/images/png/department/R&D.png';
+import HealthcareImageOne from '@/public/assets/images/png/department/Healthcare.png';
 import HealthcareImage from '@/public/assets/images/png/department/Healthcare2.png';
 import HumanResource from '@/public/assets/images/png/department/HR.png';
 import MRRecordIndustryImage from '@/public/assets/images/png/mrProducts/MRecords.png';
@@ -1165,7 +1170,7 @@ export const industriesSolutions = {
         { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
       ],
       bottomText: 'Bank-Grade Security',
-      image: FinanceImage,
+      image: FinanceImageOne,
     },
     sectionTwo: {
       label: 'Financial Services Challenges',
@@ -1366,7 +1371,7 @@ export const industriesSolutions = {
         { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
       ],
       bottomText: 'Secure, Compliant Information Management',
-      image: FinanceImage,
+      image: FinanceImageOne,
     },
     sectionTwo: {
       label: 'Insurance Industry Challenges',
@@ -1566,7 +1571,7 @@ export const industriesSolutions = {
         { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
       ],
       bottomText: 'Secure, Compliant Information Management',
-      image: HealthcareImage,
+      image: HealthcareImageOne,
     },
     sectionTwo: {
       label: 'Healthcare Industry Challenges',
@@ -1763,7 +1768,7 @@ export const industriesSolutions = {
         { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
       ],
       bottomText: 'Secure, Compliant Information Management',
-      image: RDImage,
+      image: RDImageOne,
     },
     sectionTwo: {
       label: 'Education Industry Challenges',
@@ -1962,7 +1967,7 @@ export const industriesSolutions = {
         { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
       ],
       bottomText: 'Secure, Compliant Information Management',
-      image: OperationsImage,
+      image: OperationsImageOne,
     },
     sectionTwo: {
       label: 'Manufacturing Industry Challenges',
@@ -2160,7 +2165,7 @@ export const industriesSolutions = {
         { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
       ],
       bottomText: 'Secure, Compliant Information Management',
-      image: LegalImage,
+      image: LegalImageOne,
     },
     sectionTwo: {
       label: 'Government Sector Challenges',
@@ -3647,7 +3652,7 @@ For CIOs and technology leaders, records management is no longer a peripheral co
 
 As organizations modernize their IT stacks, legacy records management systems increasingly become bottlenecks. Platforms like **MapleRecord** represent the next generation—where records management is policy-driven, automated, and intelligence-led.
 
----
+<br/>
 
 ## The Limitations of Legacy Records Systems
 
@@ -3661,7 +3666,8 @@ Traditional records management solutions were designed for static environments. 
 
 From a CIO perspective, these systems increase operational risk, cost, and technical debt.
 
----
+<br/>
+
 
 ## The Architecture Shift: Intelligent Records Management
 
@@ -3677,7 +3683,8 @@ Modern records management must integrate seamlessly into the enterprise ecosyste
 
 This approach enables continuous compliance rather than periodic remediation.
 
----
+<br/>
+
 
 ## Records as an Enterprise Intelligence Layer
 
@@ -3692,7 +3699,8 @@ CIOs gain:
 
 **MapleRecord** transforms records into a governed, searchable, and actionable enterprise asset.
 
----
+<br/>
+
 
 ## Conclusion
 
@@ -3737,7 +3745,8 @@ Government agencies manage some of the most sensitive and high-volume records—
 
 **MapleRecord’s** modern AI-driven records management platform is built to meet the unique operational, regulatory, and scale requirements of the public sector.
 
----
+<br/>
+
 
 ## 1. Supporting Transparency and Accountability
 
@@ -3752,7 +3761,8 @@ Government organizations must respond to audits, public information requests, an
 
 **Outcome:** Increased transparency and reduced compliance risk.
 
----
+<br/>
+
 
 ## 2. Faster Response to Legal and Information Requests
 
@@ -3767,7 +3777,8 @@ Public sector teams frequently handle RTI, FOI, and legal discovery requests.
 
 **Outcome:** Timely responses that meet statutory obligations.
 
----
+<br/>
+
 
 ## 3. Secure Records Management Across Departments
 
@@ -3782,7 +3793,8 @@ Government departments often operate in silos, leading to duplication and incons
 
 **Outcome:** Consistent governance across the organization.
 
----
+<br/>
+
 
 ## 4. Improving Operational Efficiency
 
@@ -3796,7 +3808,8 @@ Manual records handling slows down service delivery and increases administrative
 
 **Outcome:** Faster processing, lower operational costs, and improved public service delivery.
 
----
+<br/>
+
 
 ## 5. Building Trust Through Compliance-by-Design
 
@@ -3810,7 +3823,8 @@ Compliance is not a one-time activity for government—it is continuous.
 
 **Outcome:** Stronger governance frameworks and sustained public trust.
 
----
+<br/>
+
 
 ## Conclusion
 
