@@ -16,7 +16,7 @@ import {
   UserIcon,
   CalendarIcon,
 } from '../components/common/svgImage';
-import BlogAIImage from '../../../public/assets/images/png/BlogAIImage.png';
+import BlogAIImage from '../../../public/assets/images/png/blogImages/blogFour.png';
 import PopupModal from '../components/common/PopupModel';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -55,22 +55,22 @@ function page({ headingStart = false }) {
   }, [isOpen]);
 
   const blogArticle = {
-    label: 'The Future of Records Management: AI-Driven Automation',
-    chipText: 'Technology',
+    label: 'The ROI of Modern Records Management Systems',
+    chipText: 'Business Value',
     description:
-      'Discover how artificial intelligence is transforming the way organizations manage, classify, and retrieve critical records in 2024 and beyond.',
+      'For CIOs and IT leaders, records management is no longer a compliance-only function—it is a foundational component of enterprise information architecture. As organizations scale digitally, legacy and manual records systems introduce operational inefficiencies, security vulnerabilities, and compliance risks that directly impact cost structures and business continuity.',
     buttonsText: [
       { label: 'Request a Demo', href: '/contact-us#schedule-demo' },
     ],
     bottomText: (
       <div className="w-auto flex flex-wrap gap-2">
-        <span className="flex flex-row gap-1">
+        {/* <span className="flex flex-row gap-1">
           <UserIcon width={16} height={16} /> <span> Sarah Johnson</span>
-        </span>
+        </span> */}
         <span className="flex flex-row gap-1">
-          <CalendarIcon width={16} height={16} /> <span>December 28, 2024</span>
+          <CalendarIcon width={16} height={16} /> <span>November 20, 2025</span>
         </span>
-        8 min read
+        {/* 8 min read */}
       </div>
     ),
     image: BlogAIImage,
