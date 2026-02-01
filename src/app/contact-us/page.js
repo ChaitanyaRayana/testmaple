@@ -13,8 +13,9 @@ import 'aos/dist/aos.css';
 
 export default function page() {
   const contactDetails = [
-    { icon: 'LocationIcon', label: '102 California Drive, Whitby, ON, CA' },
-    { icon: 'PhoneIcon', label: '+1 647 804 2023' },
+    // { icon: 'LocationIcon', label: '102 California Drive, Whitby, ON, CA' },
+    { icon: 'LocationIcon', label: '105 Consumer Drive, Whitby, ON, CA' },
+    { icon: 'PhoneIcon', label: '+1 249 643 2042' },
     { icon: 'MailIcon', label: 'info@maplerecord.com' },
   ];
 
